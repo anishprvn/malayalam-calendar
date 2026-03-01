@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+    <meta charset="UTF-8">
+    <title>Malayalam Calendar January 2026 - A3 Print Ready</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@300;400;500;700&family=Noto+Sans+Malayalam:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        @page {
+            size: A3;
+            margin: 0;
+        }
+        @media print {
+            body {
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+        }
+        body {
+            font-family: 'Source Sans 3', 'Noto Sans Malayalam', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #ffffff;
+        }
+        .calendar-container {
+            width: 100%;
+            margin: auto;
+            padding: 0;
+        }
+        .month-page {
+            width: 297mm;
+            height: 420mm;
+            display: flex;
+            flex-direction: column;
+            page-break-after: always;
+            position: relative;
+            overflow: hidden;
+        }
+        .banner {
+            height: 25%;
+            width: 100%;
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+        .header-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.25);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            padding: 20px 40px;
+            box-sizing: border-box;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            border-top: 1px solid rgba(255, 255, 255, 0.4);
+        }
+        .header-title {
+            font-family: 'Source Sans 3', sans-serif;
+            font-size: 64px;
+            font-weight: 700;
+            color: #ffffff;
+            text-shadow: 0 2px 10px rgba(0,0,0,0.3);
+            margin: 0;
+            line-height: 1;
+            letter-spacing: -2px;
+        }
+        .header-subtitle {
+            font-family: 'Noto Sans Malayalam', sans-serif;
+            font-size: 24px;
+            color: #ffffff;
+            text-shadow: 0 1px 5px rgba(0,0,0,0.3);
+            margin: 0;
+            font-weight: 400;
+            text-align: right;
+        }
+        .grid-container {
+            height: 75%;
+            padding: 15mm;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+            background-color: #ffffff;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(7, 1fr);
+            border-top: 0.5px solid #e0e0e0;
+            border-left: 0.5px solid #e0e0e0;
+            width: 100%;
+        }
+        .day-name {
+            text-align: center;
+            padding: 10px;
+            background-color: #ffffff;
+            color: #666;
+            border-right: 0.5px solid #e0e0e0;
+            border-bottom: 0.5px solid #e0e0e0;
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .mal-day {
+            font-size: 14px;
+            display: block;
+            letter-spacing: 0;
+        }
+        .eng-day {
+            font-size: 10px;
+            display: block;
+        }
+        .sunday { color: #b71c1c; }
+        .cell {
+            aspect-ratio: 1 / 1;
+            border-right: 0.5px solid #e0e0e0;
+            border-bottom: 0.5px solid #e0e0e0;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: white;
+        }
+        .greg-date {
+            font-size: 48px;
+            font-weight: 700;
+            color: #333333;
+            line-height: 1;
+            z-index: 2;
+        }
+        .sunday .greg-date { color: #b71c1c; }
+        .mal-info {
+            position: absolute;
+            bottom: 8px;
+            left: 0;
+            width: 100%;
+            text-align: center;
+            font-size: 10pt;
+            color: #555;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 5px;
+        }
+        .mal-date {
+            color: #d32f2f;
+            font-weight: 700;
+        }
+        .empty { background-color: transparent; }
+        .moon-svg {
+            width: 12px;
+            height: 12px;
+            color: #555;
+        }
+        .month-label {
+            position: absolute;
+            top: 5px;
+            left: 5px;
+            width: 100%;
+            color: #d32f2f;
+            font-size: 9px;
+            font-weight: 700;
+            text-align: left;
+        }
+        .festival-container {
+            position: absolute;
+            top: 5px;
+            right: 5px;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+            gap: 1px;
+        }
+        .festival-tag {
+            background-color: rgba(255, 235, 238, 0.7); /* Light red with some transparency */
+            padding: 2px 5px;
+            border-radius: 3px;
+            font-family: 'Source Sans 3', sans-serif;
+            font-size: 9px;
+            color: #d32f2f;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 3px;
+            margin-bottom: 1px;
+            line-height: 1.2;
+        }
+        .footer {
+            margin-top: auto;
+            padding-top: 10px;
+            border-top: 1px solid #e0e0e0;
+            font-size: 10px;
+            color: #555;
+            width: 100%;
+        }
+        .footer-holidays {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2px 10px;
+            text-align: left;
+            margin-bottom: 10px;
+        }
+        .holiday-row {
+            font-size: 8px;
+            line-height: 1.1;
+            color: #444;
+        }
+        .legend {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            font-size: 9px;
+            color: #666;
+        }
+        .legend-item {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+        .flag-svg {
+            width: 16px;
+            height: 10px;
+            display: inline-block;
+            box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+
+<div class="calendar-container" id="full-calendar">
+    <!-- Months will be rendered here -->
+</div>
+
+<script>
+    const flags = {
+        DE: `<svg class="flag-svg" viewBox="0 0 5 3"><rect width="5" height="1" y="0" fill="#000"/><rect width="5" height="1" y="1" fill="#D00"/><rect width="5" height="1" y="2" fill="#FFCE00"/></svg>`,
+        IN: `<svg class="flag-svg" viewBox="0 0 90 60"><rect width="90" height="60" fill="#fff"/><rect width="90" height="20" fill="#FF9933"/><rect y="40" width="90" height="20" fill="#138808"/><circle cx="45" cy="30" r="10" fill="#000080"/></svg>`
+    };
+    flags['DE-IN'] = flags['DE'] + flags['IN'];
+
+    function getMoonSvg(type, illumination) {
+        if (type === 'new') {
+            return `<svg class="moon-svg" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1"><circle cx="12" cy="12" r="9" /></svg>`;
+        } else if (type === 'full') {
+            return `<svg class="moon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><circle cx="12" cy="12" r="9" /></svg>`;
+        } else if (type === 'first_quarter' || type === 'last_quarter') {
+            // First Quarter (Waxing): Shadow Left (sweep 0). Last Quarter (Waning): Shadow Right (sweep 1).
+            const sweep = type === 'first_quarter' ? 0 : 1;
+            return `<svg class="moon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><path d="M 12 3 A 9 9 0 0 ${sweep} 12 21 Z" fill="currentColor" stroke="none" /><circle cx="12" cy="12" r="9" /></svg>`;
+        }
+        return '';
+    }
+
+    async function renderCalendar() {
+        const container = document.getElementById('full-calendar');
+        
+        let calendarData;
+        try {
+            const response = await fetch('calendar-data-2026.json');
+            calendarData = await response.json();
+        } catch (error) {
+            console.error('Error loading calendar data:', error);
+            container.innerHTML = '<div style="text-align: center; padding: 20px;">Error loading calendar data. Please ensure you are running this via a local server (http://) and not directly from file system (file://).</div>';
+            return;
+        }
+
+        const days = ['ഞായർ|SUNDAY', 'തിങ്കൾ|MONDAY', 'ചൊവ്വ|TUESDAY', 'ബുധൻ|WEDNESDAY', 'വ്യാഴം|THURSDAY', 'വെള്ളി|FRIDAY', 'ശനി|SATURDAY'];
+        
+        calendarData.months.forEach(monthData => {
+            // Create Page Container
+            const page = document.createElement('div');
+            page.className = 'month-page';
+
+            // Banner
+            const banner = document.createElement('div');
+            banner.className = 'banner';
+            if (monthData.backgroundImage) {
+                banner.style.backgroundImage = `url('${monthData.backgroundImage}')`;
+            }
+            
+            banner.innerHTML = `
+                <div class="header-overlay">
+                    <h1 class="header-title">${monthData.month} ${calendarData.year}</h1>
+                    <h2 class="header-subtitle">${calendarData.year - 825} ${monthData.malMonthHeader}</h2>
+                </div>
+            `;
+            page.appendChild(banner);
+
+            // Grid Container
+            const gridContainer = document.createElement('div');
+            gridContainer.className = 'grid-container';
+
+            // Grid
+            const grid = document.createElement('div');
+            grid.className = 'grid';
+
+            // Day Headers
+            days.forEach((d, i) => {
+                const [mal, eng] = d.split('|');
+                const div = document.createElement('div');
+                div.className = `day-name ${i === 0 ? 'sunday' : ''}`;
+                div.innerHTML = `<span class="mal-day">${mal}</span><span class="eng-day">${eng}</span>`;
+                grid.appendChild(div);
+            });
+
+            // Empty Cells
+            for (let i = 0; i < monthData.startDayOfWeek; i++) {
+                const div = document.createElement('div');
+                div.className = 'cell empty';
+                grid.appendChild(div);
+            }
+
+            // Days
+            monthData.days.forEach(day => {
+                const div = document.createElement('div');
+                div.className = `cell ${day.isSunday || day.isHoliday ? 'sunday' : ''}`;
+                
+                let content = '';
+                if (day.malMonth) {
+                    content += `<div class="month-label">${day.malMonth}</div>`;
+                }
+                
+                if (day.holidays) {
+                    content += `<div class="festival-container">`;
+                    day.holidays.forEach(h => {
+                        content += `<div class="festival-tag">${flags[h.flag]} ${h.name}</div>`;
+                    });
+                    content += `</div>`;
+                }
+
+                content += `<span class="greg-date">${day.date}</span>`;
+                content += `<div class="mal-info"><span class="mal-date">${day.malDate}</span> ${day.star} ${getMoonSvg(day.moon, day.moon_illumination)}</div>`;
+                
+                div.innerHTML = content;
+                grid.appendChild(div);
+            });
+
+            // Empty Cells (End)
+            const totalCells = monthData.startDayOfWeek + monthData.days.length;
+            const remainingCells = (7 - (totalCells % 7)) % 7;
+            for (let i = 0; i < remainingCells; i++) {
+                const div = document.createElement('div');
+                div.className = 'cell empty';
+                grid.appendChild(div);
+            }
+
+            gridContainer.appendChild(grid);
+
+            // Footer
+            const footer = document.createElement('div');
+            footer.className = 'footer';
+            
+            const monthHolidays = monthData.days
+                .filter(d => d.holidays)
+                .flatMap(d => d.holidays.map(h => `<div class="holiday-row"><b>${d.date}: ${h.name}</b> – ${h.desc || ''}</div>`))
+                .join('');
+
+            footer.innerHTML = `
+                <div class="footer-holidays">${monthHolidays || 'No Holidays'}</div>
+                <div class="legend">
+                    <div class="legend-item">${getMoonSvg('full', 100)} <span>Full Moon</span></div>
+                    <div class="legend-item">${getMoonSvg('new', 0)} <span>New Moon</span></div>
+                    <div class="legend-item">${getMoonSvg('first_quarter', 50)} <span>Half Moon</span></div>
+                </div>
+            `;
+            gridContainer.appendChild(footer);
+
+            page.appendChild(gridContainer);
+
+            container.appendChild(page);
+        });
+    }
+
+    document.addEventListener('DOMContentLoaded', renderCalendar);
+</script>
+</body>
+</html>

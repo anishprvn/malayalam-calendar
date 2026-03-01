@@ -1,0 +1,3302 @@
+{
+    "year": 2026,
+    "months": [
+        {
+            "year": 2026,
+            "month": "JANUARY",
+            "malMonthHeader": "ധനു - മകരം",
+            "startDayOfWeek": 4,
+            "days": [
+                {
+                    "date": 1,
+                    "malDate": "17",
+                    "star": "രോഹിണി",
+                    "moon": "waxing",
+                    "moon_illumination": 93.26,
+                    "isSunday": false,
+                    "malMonth": "ധനു",
+                    "holidays": [
+                        {
+                            "name": "Neujahr",
+                            "flag": "DE",
+                            "desc": "New Year's Day, marking the beginning of the Gregorian calendar year."
+                        }
+                    ],
+                    "isHoliday": true
+                },
+                {
+                    "date": 2,
+                    "malDate": "18",
+                    "star": "മകയിരം",
+                    "moon": "waxing",
+                    "moon_illumination": 97.96,
+                    "isSunday": false,
+                    "holidays": [
+                        {
+                            "name": "Mannam Jayanthi",
+                            "flag": "IN",
+                            "desc": "Birthday of Mannathu Padmanabhan, a social reformer and founder of the Nair Service Society."
+                        }
+                    ],
+                    "isHoliday": true
+                },
+                {
+                    "date": 3,
+                    "malDate": "19",
+                    "star": "തിരുവാതിര",
+                    "moon": "full",
+                    "moon_illumination": 99.86,
+                    "isSunday": false
+                },
+                {
+                    "date": 4,
+                    "malDate": "20",
+                    "star": "പുണർതം",
+                    "moon": "waning",
+                    "moon_illumination": 98.82,
+                    "isSunday": true
+                },
+                {
+                    "date": 5,
+                    "malDate": "21",
+                    "star": "പൂയം",
+                    "moon": "waning",
+                    "moon_illumination": 95.14,
+                    "isSunday": false
+                },
+                {
+                    "date": 6,
+                    "malDate": "22",
+                    "star": "ആയില്യം",
+                    "moon": "waning",
+                    "moon_illumination": 89.23,
+                    "isSunday": false,
+                    "holidays": [
+                        {
+                            "name": "Heilige Drei Könige",
+                            "flag": "DE",
+                            "desc": "Epiphany, celebrating the visit of the Magi to the Christ Child."
+                        }
+                    ],
+                    "isHoliday": true
+                },
+                {
+                    "date": 7,
+                    "malDate": "23",
+                    "star": "മകം",
+                    "moon": "waning",
+                    "moon_illumination": 81.62,
+                    "isSunday": false
+                },
+                {
+                    "date": 8,
+                    "malDate": "24",
+                    "star": "പൂരം",
+                    "moon": "waning",
+                    "moon_illumination": 72.85,
+                    "isSunday": false
+                },
+                {
+                    "date": 9,
+                    "malDate": "25",
+                    "star": "ഉത്രം",
+                    "moon": "waning",
+                    "moon_illumination": 63.4,
+                    "isSunday": false
+                },
+                {
+                    "date": 10,
+                    "malDate": "26",
+                    "star": "അത്തം",
+                    "moon": "last_quarter",
+                    "moon_illumination": 49.66,
+                    "isSunday": false
+                },
+                {
+                    "date": 11,
+                    "malDate": "27",
+                    "star": "ചിത്തിര",
+                    "moon": "waning",
+                    "moon_illumination": 44.07,
+                    "isSunday": true
+                },
+                {
+                    "date": 12,
+                    "malDate": "28",
+                    "star": "ചോതി",
+                    "moon": "waning",
+                    "moon_illumination": 34.8,
+                    "isSunday": false
+                },
+                {
+                    "date": 13,
+                    "malDate": "29",
+                    "star": "വിശാഖം",
+                    "moon": "waning",
+                    "moon_illumination": 26.16,
+                    "isSunday": false
+                },
+                {
+                    "date": 14,
+                    "malDate": "1",
+                    "star": "അനിഴം",
+                    "moon": "waning",
+                    "moon_illumination": 18.36,
+                    "isSunday": false,
+                    "malMonth": "മകരം"
+                },
+                {
+                    "date": 15,
+                    "malDate": "2",
+                    "star": "അനിഴം",
+                    "moon": "waning",
+                    "moon_illumination": 11.66,
+                    "isSunday": false,
+                    "holidays": [
+                        {
+                            "name": "Makara Vilakku",
+                            "flag": "IN",
+                            "desc": "A major annual festival held at the Sabarimala Ayyappa temple in Kerala."
+                        }
+                    ],
+                    "isHoliday": true
+                },
+                {
+                    "date": 16,
+                    "malDate": "3",
+                    "star": "തൃക്കേട്ട",
+                    "moon": "waning",
+                    "moon_illumination": 6.28,
+                    "isSunday": false
+                },
+                {
+                    "date": 17,
+                    "malDate": "4",
+                    "star": "മൂലം",
+                    "moon": "waning",
+                    "moon_illumination": 2.45,
+                    "isSunday": false
+                },
+                {
+                    "date": 18,
+                    "malDate": "5",
+                    "star": "പൂരാടം",
+                    "moon": "waning",
+                    "moon_illumination": 0.4,
+                    "isSunday": true
+                },
+                {
+                    "date": 19,
+                    "malDate": "6",
+                    "star": "ഉത്രാടം",
+                    "moon": "new",
+                    "moon_illumination": 0.09,
+                    "isSunday": false
+                },
+                {
+                    "date": 20,
+                    "malDate": "7",
+                    "star": "തിരുവോണം",
+                    "moon": "waxing",
+                    "moon_illumination": 2.23,
+                    "isSunday": false
+                },
+                {
+                    "date": 21,
+                    "malDate": "8",
+                    "star": "അവിട്ടം",
+                    "moon": "waxing",
+                    "moon_illumination": 6.24,
+                    "isSunday": false
+                },
+                {
+                    "date": 22,
+                    "malDate": "9",
+                    "star": "ചതയം",
+                    "moon": "waxing",
+                    "moon_illumination": 12.26,
+                    "isSunday": false
+                },
+                {
+                    "date": 23,
+                    "malDate": "10",
+                    "star": "പൂരുരുട്ടാതി",
+                    "moon": "waxing",
+                    "moon_illumination": 20.1,
+                    "isSunday": false
+                },
+                {
+                    "date": 24,
+                    "malDate": "11",
+                    "star": "ഉത്രട്ടാതി",
+                    "moon": "waxing",
+                    "moon_illumination": 29.47,
+                    "isSunday": false
+                },
+                {
+                    "date": 25,
+                    "malDate": "12",
+                    "star": "രേവതി",
+                    "moon": "waxing",
+                    "moon_illumination": 39.99,
+                    "isSunday": true
+                },
+                {
+                    "date": 26,
+                    "malDate": "13",
+                    "star": "അശ്വതി",
+                    "moon": "first_quarter",
+                    "moon_illumination": 50.23,
+                    "isSunday": false,
+                    "holidays": [
+                        {
+                            "name": "Republic Day",
+                            "flag": "IN",
+                            "desc": "Commemorates the enactment of the Constitution of India in 1950."
+                        }
+                    ],
+                    "isHoliday": true
+                },
+                {
+                    "date": 27,
+                    "malDate": "14",
+                    "star": "ഭരണി",
+                    "moon": "waxing",
+                    "moon_illumination": 62.46,
+                    "isSunday": false
+                },
+                {
+                    "date": 28,
+                    "malDate": "15",
+                    "star": "കാർത്തിക",
+                    "moon": "waxing",
+                    "moon_illumination": 73.24,
+                    "isSunday": false
+                },
+                {
+                    "date": 29,
+                    "malDate": "16",
+                    "star": "രോഹിണി",
+                    "moon": "waxing",
+                    "moon_illumination": 82.87,
+                    "isSunday": false
+                },
+                {
+                    "date": 30,
+                    "malDate": "17",
+                    "star": "മകയിരം",
+                    "moon": "waxing",
+                    "moon_illumination": 90.74,
+                    "isSunday": false
+                },
+                {
+                    "date": 31,
+                    "malDate": "18",
+                    "star": "തിരുവാതിര",
+                    "moon": "waxing",
+                    "moon_illumination": 96.36,
+                    "isSunday": false
+                }
+            ],
+            "backgroundImage": "img/021-Theyyam.jpg"
+        },
+        {
+            "year": 2026,
+            "month": "FEBRUARY",
+            "malMonthHeader": "മകരം - കുംഭം",
+            "startDayOfWeek": 0,
+            "days": [
+                {
+                    "date": 1,
+                    "malDate": "19",
+                    "star": "പുണർതം",
+                    "moon": "waxing",
+                    "moon_illumination": 99.41,
+                    "isSunday": true,
+                    "malMonth": "മകരം"
+                },
+                {
+                    "date": 2,
+                    "malDate": "20",
+                    "star": "ആയില്യം",
+                    "moon": "full",
+                    "moon_illumination": 99.96,
+                    "isSunday": false
+                },
+                {
+                    "date": 3,
+                    "malDate": "21",
+                    "star": "മകം",
+                    "moon": "waning",
+                    "moon_illumination": 97.66,
+                    "isSunday": false
+                },
+                {
+                    "date": 4,
+                    "malDate": "22",
+                    "star": "പൂരം",
+                    "moon": "waning",
+                    "moon_illumination": 93.3,
+                    "isSunday": false
+                },
+                {
+                    "date": 5,
+                    "malDate": "23",
+                    "star": "ഉത്രം",
+                    "moon": "waning",
+                    "moon_illumination": 87.11,
+                    "isSunday": false
+                },
+                {
+                    "date": 6,
+                    "malDate": "24",
+                    "star": "അത്തം",
+                    "moon": "waning",
+                    "moon_illumination": 79.53,
+                    "isSunday": false
+                },
+                {
+                    "date": 7,
+                    "malDate": "25",
+                    "star": "ചിത്തിര",
+                    "moon": "waning",
+                    "moon_illumination": 70.98,
+                    "isSunday": false
+                },
+                {
+                    "date": 8,
+                    "malDate": "26",
+                    "star": "ചിത്തിര",
+                    "moon": "waning",
+                    "moon_illumination": 61.83,
+                    "isSunday": true
+                },
+                {
+                    "date": 9,
+                    "malDate": "27",
+                    "star": "ചോതി",
+                    "moon": "last_quarter",
+                    "moon_illumination": 49.63,
+                    "isSunday": false
+                },
+                {
+                    "date": 10,
+                    "malDate": "28",
+                    "star": "വിശാഖം",
+                    "moon": "waning",
+                    "moon_illumination": 42.96,
+                    "isSunday": false
+                },
+                {
+                    "date": 11,
+                    "malDate": "29",
+                    "star": "അനിഴം",
+                    "moon": "waning",
+                    "moon_illumination": 33.8,
+                    "isSunday": false
+                },
+                {
+                    "date": 12,
+                    "malDate": "30",
+                    "star": "തൃക്കേട്ട",
+                    "moon": "waning",
+                    "moon_illumination": 25.16,
+                    "isSunday": false
+                },
+                {
+                    "date": 13,
+                    "malDate": "1",
+                    "star": "മൂലം",
+                    "moon": "waning",
+                    "moon_illumination": 17.32,
+                    "isSunday": false,
+                    "malMonth": "കുംഭം"
+                },
+                {
+                    "date": 14,
+                    "malDate": "2",
+                    "star": "പൂരാടം",
+                    "moon": "waning",
+                    "moon_illumination": 10.58,
+                    "isSunday": false
+                },
+                {
+                    "date": 15,
+                    "malDate": "3",
+                    "star": "ഉത്രാടം",
+                    "moon": "waning",
+                    "moon_illumination": 5.24,
+                    "isSunday": true
+                },
+                {
+                    "date": 16,
+                    "malDate": "4",
+                    "star": "തിരുവോണം",
+                    "moon": "waning",
+                    "moon_illumination": 1.64,
+                    "isSunday": false
+                },
+                {
+                    "date": 17,
+                    "malDate": "5",
+                    "star": "അവിട്ടം",
+                    "moon": "new",
+                    "moon_illumination": 0.01,
+                    "isSunday": false
+                },
+                {
+                    "date": 18,
+                    "malDate": "6",
+                    "star": "ചതയം",
+                    "moon": "waxing",
+                    "moon_illumination": 0.72,
+                    "isSunday": false
+                },
+                {
+                    "date": 19,
+                    "malDate": "7",
+                    "star": "പൂരുരുട്ടാതി",
+                    "moon": "waxing",
+                    "moon_illumination": 3.73,
+                    "isSunday": false
+                },
+                {
+                    "date": 20,
+                    "malDate": "8",
+                    "star": "ഉത്രട്ടാതി",
+                    "moon": "waxing",
+                    "moon_illumination": 9.05,
+                    "isSunday": false
+                },
+                {
+                    "date": 21,
+                    "malDate": "9",
+                    "star": "രേവതി",
+                    "moon": "waxing",
+                    "moon_illumination": 16.49,
+                    "isSunday": false
+                },
+                {
+                    "date": 22,
+                    "malDate": "10",
+                    "star": "അശ്വതി",
+                    "moon": "waxing",
+                    "moon_illumination": 25.71,
+                    "isSunday": true
+                },
+                {
+                    "date": 23,
+                    "malDate": "11",
+                    "star": "ഭരണി",
+                    "moon": "waxing",
+                    "moon_illumination": 36.24,
+                    "isSunday": false
+                },
+                {
+                    "date": 24,
+                    "malDate": "12",
+                    "star": "കാർത്തിക",
+                    "moon": "first_quarter",
+                    "moon_illumination": 50.38,
+                    "isSunday": false
+                },
+                {
+                    "date": 25,
+                    "malDate": "13",
+                    "star": "രോഹിണി",
+                    "moon": "waxing",
+                    "moon_illumination": 58.94,
+                    "isSunday": false
+                },
+                {
+                    "date": 26,
+                    "malDate": "14",
+                    "star": "മകയിരം",
+                    "moon": "waxing",
+                    "moon_illumination": 69.88,
+                    "isSunday": false
+                },
+                {
+                    "date": 27,
+                    "malDate": "15",
+                    "star": "തിരുവാതിര",
+                    "moon": "waxing",
+                    "moon_illumination": 79.76,
+                    "isSunday": false
+                },
+                {
+                    "date": 28,
+                    "malDate": "16",
+                    "star": "പുണർതം",
+                    "moon": "waxing",
+                    "moon_illumination": 88.04,
+                    "isSunday": false
+                }
+            ],
+            "backgroundImage": "img/055-Theyyam.jpg"
+        },
+        {
+            "year": 2026,
+            "month": "MARCH",
+            "malMonthHeader": "കുംഭം - മീനം",
+            "startDayOfWeek": 0,
+            "days": [
+                {
+                    "date": 1,
+                    "malDate": "17",
+                    "star": "പൂയം",
+                    "moon": "waxing",
+                    "moon_illumination": 94.32,
+                    "isSunday": true,
+                    "malMonth": "കുംഭം"
+                },
+                {
+                    "date": 2,
+                    "malDate": "18",
+                    "star": "ആയില്യം",
+                    "moon": "waxing",
+                    "moon_illumination": 98.33,
+                    "isSunday": false
+                },
+                {
+                    "date": 3,
+                    "malDate": "19",
+                    "star": "മകം",
+                    "moon": "full",
+                    "moon_illumination": 99.99,
+                    "isSunday": false
+                },
+                {
+                    "date": 4,
+                    "malDate": "20",
+                    "star": "പൂരം",
+                    "moon": "waning",
+                    "moon_illumination": 99.26,
+                    "isSunday": false
+                },
+                {
+                    "date": 5,
+                    "malDate": "21",
+                    "star": "ഉത്രം",
+                    "moon": "waning",
+                    "moon_illumination": 96.41,
+                    "isSunday": false
+                },
+                {
+                    "date": 6,
+                    "malDate": "22",
+                    "star": "അത്തം",
+                    "moon": "waning",
+                    "moon_illumination": 91.7,
+                    "isSunday": false
+                },
+                {
+                    "date": 7,
+                    "malDate": "23",
+                    "star": "ചിത്തിര",
+                    "moon": "waning",
+                    "moon_illumination": 85.44,
+                    "isSunday": false
+                },
+                {
+                    "date": 8,
+                    "malDate": "24",
+                    "star": "ചോതി",
+                    "moon": "waning",
+                    "moon_illumination": 77.96,
+                    "isSunday": true
+                },
+                {
+                    "date": 9,
+                    "malDate": "25",
+                    "star": "വിശാഖം",
+                    "moon": "waning",
+                    "moon_illumination": 69.57,
+                    "isSunday": false
+                },
+                {
+                    "date": 10,
+                    "malDate": "26",
+                    "star": "അനിഴം",
+                    "moon": "waning",
+                    "moon_illumination": 60.55,
+                    "isSunday": false
+                },
+                {
+                    "date": 11,
+                    "malDate": "27",
+                    "star": "തൃക്കേട്ട",
+                    "moon": "last_quarter",
+                    "moon_illumination": 49.99,
+                    "isSunday": false
+                },
+                {
+                    "date": 12,
+                    "malDate": "28",
+                    "star": "മൂലം",
+                    "moon": "waning",
+                    "moon_illumination": 41.71,
+                    "isSunday": false
+                },
+                {
+                    "date": 13,
+                    "malDate": "29",
+                    "star": "പൂരാടം",
+                    "moon": "waning",
+                    "moon_illumination": 32.43,
+                    "isSunday": false
+                },
+                {
+                    "date": 14,
+                    "malDate": "30",
+                    "star": "ഉത്രാടം",
+                    "moon": "waning",
+                    "moon_illumination": 23.62,
+                    "isSunday": false
+                },
+                {
+                    "date": 15,
+                    "malDate": "1",
+                    "star": "ഉത്രാടം",
+                    "moon": "waning",
+                    "moon_illumination": 15.65,
+                    "isSunday": true,
+                    "malMonth": "മീനം"
+                },
+                {
+                    "date": 16,
+                    "malDate": "2",
+                    "star": "തിരുവോണം",
+                    "moon": "waning",
+                    "moon_illumination": 8.9,
+                    "isSunday": false
+                },
+                {
+                    "date": 17,
+                    "malDate": "3",
+                    "star": "അവിട്ടം",
+                    "moon": "waning",
+                    "moon_illumination": 3.79,
+                    "isSunday": false
+                },
+                {
+                    "date": 18,
+                    "malDate": "4",
+                    "star": "ചതയം",
+                    "moon": "waning",
+                    "moon_illumination": 0.75,
+                    "isSunday": false
+                },
+                {
+                    "date": 19,
+                    "malDate": "5",
+                    "star": "പൂരുരുട്ടാതി",
+                    "moon": "new",
+                    "moon_illumination": 0.03,
+                    "isSunday": false
+                },
+                {
+                    "date": 20,
+                    "malDate": "6",
+                    "star": "ഉത്രട്ടാതി",
+                    "moon": "waxing",
+                    "moon_illumination": 2.07,
+                    "isSunday": false
+                },
+                {
+                    "date": 21,
+                    "malDate": "7",
+                    "star": "രേവതി",
+                    "moon": "waxing",
+                    "moon_illumination": 6.66,
+                    "isSunday": false
+                },
+                {
+                    "date": 22,
+                    "malDate": "8",
+                    "star": "അശ്വതി",
+                    "moon": "waxing",
+                    "moon_illumination": 13.65,
+                    "isSunday": true
+                },
+                {
+                    "date": 23,
+                    "malDate": "9",
+                    "star": "ഭരണി",
+                    "moon": "waxing",
+                    "moon_illumination": 22.64,
+                    "isSunday": false
+                },
+                {
+                    "date": 24,
+                    "malDate": "10",
+                    "star": "രോഹിണി",
+                    "moon": "waxing",
+                    "moon_illumination": 33.06,
+                    "isSunday": false
+                },
+                {
+                    "date": 25,
+                    "malDate": "11",
+                    "star": "മകയിരം",
+                    "moon": "waxing",
+                    "moon_illumination": 44.28,
+                    "isSunday": false
+                },
+                {
+                    "date": 26,
+                    "malDate": "12",
+                    "star": "തിരുവാതിര",
+                    "moon": "first_quarter",
+                    "moon_illumination": 50.46,
+                    "isSunday": false
+                },
+                {
+                    "date": 27,
+                    "malDate": "13",
+                    "star": "പുണർതം",
+                    "moon": "waxing",
+                    "moon_illumination": 66.58,
+                    "isSunday": false
+                },
+                {
+                    "date": 28,
+                    "malDate": "14",
+                    "star": "പൂയം",
+                    "moon": "waxing",
+                    "moon_illumination": 76.53,
+                    "isSunday": false
+                },
+                {
+                    "date": 29,
+                    "malDate": "15",
+                    "star": "ആയില്യം",
+                    "moon": "waxing",
+                    "moon_illumination": 85.06,
+                    "isSunday": true
+                },
+                {
+                    "date": 30,
+                    "malDate": "16",
+                    "star": "മകം",
+                    "moon": "waxing",
+                    "moon_illumination": 91.83,
+                    "isSunday": false
+                },
+                {
+                    "date": 31,
+                    "malDate": "17",
+                    "star": "പൂരം",
+                    "moon": "waxing",
+                    "moon_illumination": 96.62,
+                    "isSunday": false
+                }
+            ],
+            "backgroundImage": "img/088-Paddy-Field-Wayanad.jpg"
+        },
+        {
+            "year": 2026,
+            "month": "APRIL",
+            "malMonthHeader": "മീനം - മേടം",
+            "startDayOfWeek": 3,
+            "days": [
+                {
+                    "date": 1,
+                    "malDate": "18",
+                    "star": "ഉത്രം",
+                    "moon": "waxing",
+                    "moon_illumination": 99.31,
+                    "isSunday": false,
+                    "malMonth": "മീനം"
+                },
+                {
+                    "date": 2,
+                    "malDate": "19",
+                    "star": "അത്തം",
+                    "moon": "full",
+                    "moon_illumination": 99.93,
+                    "isSunday": false
+                },
+                {
+                    "date": 3,
+                    "malDate": "20",
+                    "star": "ചിത്തിര",
+                    "moon": "waning",
+                    "moon_illumination": 98.45,
+                    "isSunday": false,
+                    "holidays": [
+                        {
+                            "name": "Karfreitag",
+                            "flag": "DE",
+                            "desc": "Good Friday, commemorating the crucifixion of Jesus."
+                        }
+                    ],
+                    "isHoliday": true
+                },
+                {
+                    "date": 4,
+                    "malDate": "21",
+                    "star": "ചോതി",
+                    "moon": "waning",
+                    "moon_illumination": 95.16,
+                    "isSunday": false
+                },
+                {
+                    "date": 5,
+                    "malDate": "22",
+                    "star": "വിശാഖം",
+                    "moon": "waning",
+                    "moon_illumination": 90.23,
+                    "isSunday": true
+                },
+                {
+                    "date": 6,
+                    "malDate": "23",
+                    "star": "അനിഴം",
+                    "moon": "waning",
+                    "moon_illumination": 83.89,
+                    "isSunday": false,
+                    "holidays": [
+                        {
+                            "name": "Ostermontag",
+                            "flag": "DE",
+                            "desc": "Easter Monday, the day after Easter Sunday."
+                        }
+                    ],
+                    "isHoliday": true
+                },
+                {
+                    "date": 7,
+                    "malDate": "24",
+                    "star": "തൃക്കേട്ട",
+                    "moon": "waning",
+                    "moon_illumination": 76.38,
+                    "isSunday": false
+                },
+                {
+                    "date": 8,
+                    "malDate": "25",
+                    "star": "തൃക്കേട്ട",
+                    "moon": "waning",
+                    "moon_illumination": 67.95,
+                    "isSunday": false
+                },
+                {
+                    "date": 9,
+                    "malDate": "26",
+                    "star": "മൂലം",
+                    "moon": "waning",
+                    "moon_illumination": 58.83,
+                    "isSunday": false
+                },
+                {
+                    "date": 10,
+                    "malDate": "27",
+                    "star": "പൂരാടം",
+                    "moon": "last_quarter",
+                    "moon_illumination": 49.67,
+                    "isSunday": false
+                },
+                {
+                    "date": 11,
+                    "malDate": "28",
+                    "star": "ഉത്രാടം",
+                    "moon": "waning",
+                    "moon_illumination": 39.56,
+                    "isSunday": false
+                },
+                {
+                    "date": 12,
+                    "malDate": "29",
+                    "star": "തിരുവോണം",
+                    "moon": "waning",
+                    "moon_illumination": 30.0,
+                    "isSunday": true
+                },
+                {
+                    "date": 13,
+                    "malDate": "30",
+                    "star": "അവിട്ടം",
+                    "moon": "waning",
+                    "moon_illumination": 20.99,
+                    "isSunday": false
+                },
+                {
+                    "date": 14,
+                    "malDate": "1",
+                    "star": "ചതയം",
+                    "moon": "waning",
+                    "moon_illumination": 12.99,
+                    "isSunday": false,
+                    "malMonth": "മേടം",
+                    "holidays": [
+                        {
+                            "name": "Vishu",
+                            "flag": "IN",
+                            "desc": "Malayalam New Year festival symbolizing hope and prosperity."
+                        }
+                    ],
+                    "isHoliday": true
+                },
+                {
+                    "date": 15,
+                    "malDate": "2",
+                    "star": "പൂരുരുട്ടാതി",
+                    "moon": "waning",
+                    "moon_illumination": 6.5,
+                    "isSunday": false
+                },
+                {
+                    "date": 16,
+                    "malDate": "3",
+                    "star": "ഉത്രട്ടാതി",
+                    "moon": "waning",
+                    "moon_illumination": 2.07,
+                    "isSunday": false
+                },
+                {
+                    "date": 17,
+                    "malDate": "4",
+                    "star": "രേവതി",
+                    "moon": "new",
+                    "moon_illumination": 0.12,
+                    "isSunday": false
+                },
+                {
+                    "date": 18,
+                    "malDate": "5",
+                    "star": "അശ്വതി",
+                    "moon": "waxing",
+                    "moon_illumination": 1.08,
+                    "isSunday": false
+                },
+                {
+                    "date": 19,
+                    "malDate": "6",
+                    "star": "ഭരണി",
+                    "moon": "waxing",
+                    "moon_illumination": 4.87,
+                    "isSunday": true
+                },
+                {
+                    "date": 20,
+                    "malDate": "7",
+                    "star": "കാർത്തിക",
+                    "moon": "waxing",
+                    "moon_illumination": 11.3,
+                    "isSunday": false
+                },
+                {
+                    "date": 21,
+                    "malDate": "8",
+                    "star": "രോഹിണി",
+                    "moon": "waxing",
+                    "moon_illumination": 19.9,
+                    "isSunday": false
+                },
+                {
+                    "date": 22,
+                    "malDate": "9",
+                    "star": "മകയിരം",
+                    "moon": "waxing",
+                    "moon_illumination": 30.03,
+                    "isSunday": false
+                },
+                {
+                    "date": 23,
+                    "malDate": "10",
+                    "star": "തിരുവാതിര",
+                    "moon": "waxing",
+                    "moon_illumination": 41.02,
+                    "isSunday": false
+                },
+                {
+                    "date": 24,
+                    "malDate": "11",
+                    "star": "പുണർതം",
+                    "moon": "first_quarter",
+                    "moon_illumination": 50.34,
+                    "isSunday": false
+                },
+                {
+                    "date": 25,
+                    "malDate": "12",
+                    "star": "പൂയം",
+                    "moon": "waxing",
+                    "moon_illumination": 62.99,
+                    "isSunday": false
+                },
+                {
+                    "date": 26,
+                    "malDate": "13",
+                    "star": "മകം",
+                    "moon": "waxing",
+                    "moon_illumination": 72.93,
+                    "isSunday": true
+                },
+                {
+                    "date": 27,
+                    "malDate": "14",
+                    "star": "പൂരം",
+                    "moon": "waxing",
+                    "moon_illumination": 81.64,
+                    "isSunday": false
+                },
+                {
+                    "date": 28,
+                    "malDate": "15",
+                    "star": "ഉത്രം",
+                    "moon": "waxing",
+                    "moon_illumination": 88.84,
+                    "isSunday": false
+                },
+                {
+                    "date": 29,
+                    "malDate": "16",
+                    "star": "അത്തം",
+                    "moon": "waxing",
+                    "moon_illumination": 94.32,
+                    "isSunday": false
+                },
+                {
+                    "date": 30,
+                    "malDate": "17",
+                    "star": "ചിത്തിര",
+                    "moon": "waxing",
+                    "moon_illumination": 97.95,
+                    "isSunday": false
+                }
+            ],
+            "backgroundImage": "img/160 Yakshagana Puppet Show_Kasaragod.jpg"
+        },
+        {
+            "year": 2026,
+            "month": "MAY",
+            "malMonthHeader": "മേടം - ഇടവം",
+            "startDayOfWeek": 5,
+            "days": [
+                {
+                    "date": 1,
+                    "malDate": "18",
+                    "star": "ചിത്തിര",
+                    "moon": "waxing",
+                    "moon_illumination": 99.68,
+                    "isSunday": false,
+                    "malMonth": "മേടം",
+                    "holidays": [
+                        {
+                            "name": "Tag der Arbeit",
+                            "flag": "DE",
+                            "desc": "Labour Day, celebrating the achievements of workers."
+                        }
+                    ],
+                    "isHoliday": true
+                },
+                {
+                    "date": 2,
+                    "malDate": "19",
+                    "star": "ചോതി",
+                    "moon": "full",
+                    "moon_illumination": 99.84,
+                    "isSunday": false
+                },
+                {
+                    "date": 3,
+                    "malDate": "20",
+                    "star": "വിശാഖം",
+                    "moon": "waning",
+                    "moon_illumination": 97.56,
+                    "isSunday": true
+                },
+                {
+                    "date": 4,
+                    "malDate": "21",
+                    "star": "അനിഴം",
+                    "moon": "waning",
+                    "moon_illumination": 93.88,
+                    "isSunday": false
+                },
+                {
+                    "date": 5,
+                    "malDate": "22",
+                    "star": "തൃക്കേട്ട",
+                    "moon": "waning",
+                    "moon_illumination": 88.66,
+                    "isSunday": false
+                },
+                {
+                    "date": 6,
+                    "malDate": "23",
+                    "star": "മൂലം",
+                    "moon": "waning",
+                    "moon_illumination": 82.05,
+                    "isSunday": false
+                },
+                {
+                    "date": 7,
+                    "malDate": "24",
+                    "star": "പൂരാടം",
+                    "moon": "waning",
+                    "moon_illumination": 74.27,
+                    "isSunday": false
+                },
+                {
+                    "date": 8,
+                    "malDate": "25",
+                    "star": "ഉത്രാടം",
+                    "moon": "waning",
+                    "moon_illumination": 65.5,
+                    "isSunday": false
+                },
+                {
+                    "date": 9,
+                    "malDate": "26",
+                    "star": "തിരുവോണം",
+                    "moon": "waning",
+                    "moon_illumination": 55.99,
+                    "isSunday": false
+                },
+                {
+                    "date": 10,
+                    "malDate": "27",
+                    "star": "അവിട്ടം",
+                    "moon": "last_quarter",
+                    "moon_illumination": 49.79,
+                    "isSunday": true
+                },
+                {
+                    "date": 11,
+                    "malDate": "28",
+                    "star": "ചതയം",
+                    "moon": "waning",
+                    "moon_illumination": 35.89,
+                    "isSunday": false
+                },
+                {
+                    "date": 12,
+                    "malDate": "29",
+                    "star": "പൂരുരുട്ടാതി",
+                    "moon": "waning",
+                    "moon_illumination": 26.04,
+                    "isSunday": false
+                },
+                {
+                    "date": 13,
+                    "malDate": "30",
+                    "star": "ഉത്രട്ടാതി",
+                    "moon": "waning",
+                    "moon_illumination": 17.0,
+                    "isSunday": false
+                },
+                {
+                    "date": 14,
+                    "malDate": "31",
+                    "star": "രേവതി",
+                    "moon": "waning",
+                    "moon_illumination": 9.34,
+                    "isSunday": false,
+                    "holidays": [
+                        {
+                            "name": "Christi Himmelfahrt",
+                            "flag": "DE",
+                            "desc": "Ascension Day, commemorating the ascension of Jesus into heaven."
+                        }
+                    ],
+                    "isHoliday": true
+                },
+                {
+                    "date": 15,
+                    "malDate": "1",
+                    "star": "അശ്വതി",
+                    "moon": "waning",
+                    "moon_illumination": 3.69,
+                    "isSunday": false,
+                    "malMonth": "ഇടവം"
+                },
+                {
+                    "date": 16,
+                    "malDate": "2",
+                    "star": "ഭരണി",
+                    "moon": "waning",
+                    "moon_illumination": 0.63,
+                    "isSunday": false
+                },
+                {
+                    "date": 17,
+                    "malDate": "3",
+                    "star": "കാർത്തിക",
+                    "moon": "new",
+                    "moon_illumination": 0.19,
+                    "isSunday": true
+                },
+                {
+                    "date": 18,
+                    "malDate": "4",
+                    "star": "രോഹിണി",
+                    "moon": "waxing",
+                    "moon_illumination": 3.45,
+                    "isSunday": false
+                },
+                {
+                    "date": 19,
+                    "malDate": "5",
+                    "star": "മകയിരം",
+                    "moon": "waxing",
+                    "moon_illumination": 9.17,
+                    "isSunday": false
+                },
+                {
+                    "date": 20,
+                    "malDate": "6",
+                    "star": "തിരുവാതിര",
+                    "moon": "waxing",
+                    "moon_illumination": 17.19,
+                    "isSunday": false
+                },
+                {
+                    "date": 21,
+                    "malDate": "7",
+                    "star": "പുണർതം",
+                    "moon": "waxing",
+                    "moon_illumination": 26.83,
+                    "isSunday": false
+                },
+                {
+                    "date": 22,
+                    "malDate": "8",
+                    "star": "പൂയം",
+                    "moon": "waxing",
+                    "moon_illumination": 37.4,
+                    "isSunday": false
+                },
+                {
+                    "date": 23,
+                    "malDate": "9",
+                    "star": "ആയില്യം",
+                    "moon": "first_quarter",
+                    "moon_illumination": 50.04,
+                    "isSunday": false
+                },
+                {
+                    "date": 24,
+                    "malDate": "10",
+                    "star": "മകം",
+                    "moon": "waxing",
+                    "moon_illumination": 58.84,
+                    "isSunday": true
+                },
+                {
+                    "date": 25,
+                    "malDate": "11",
+                    "star": "പൂരം",
+                    "moon": "waxing",
+                    "moon_illumination": 68.76,
+                    "isSunday": false,
+                    "holidays": [
+                        {
+                            "name": "Pfingstmontag",
+                            "flag": "DE",
+                            "desc": "Whit Monday, the day after Pentecost."
+                        }
+                    ],
+                    "isHoliday": true
+                },
+                {
+                    "date": 26,
+                    "malDate": "12",
+                    "star": "ഉത്രം",
+                    "moon": "waxing",
+                    "moon_illumination": 77.66,
+                    "isSunday": false
+                },
+                {
+                    "date": 27,
+                    "malDate": "13",
+                    "star": "അത്തം",
+                    "moon": "waxing",
+                    "moon_illumination": 85.28,
+                    "isSunday": false
+                },
+                {
+                    "date": 28,
+                    "malDate": "14",
+                    "star": "ചിത്തിര",
+                    "moon": "waxing",
+                    "moon_illumination": 91.43,
+                    "isSunday": false
+                },
+                {
+                    "date": 29,
+                    "malDate": "15",
+                    "star": "ചോതി",
+                    "moon": "waxing",
+                    "moon_illumination": 95.96,
+                    "isSunday": false
+                },
+                {
+                    "date": 30,
+                    "malDate": "16",
+                    "star": "വിശാഖം",
+                    "moon": "waxing",
+                    "moon_illumination": 98.77,
+                    "isSunday": false
+                },
+                {
+                    "date": 31,
+                    "malDate": "17",
+                    "star": "അനിഴം",
+                    "moon": "full",
+                    "moon_illumination": 99.81,
+                    "isSunday": true
+                }
+            ],
+            "backgroundImage": "img/208 Muchilottu Bhagavathy Theyyam.jpg"
+        },
+        {
+            "year": 2026,
+            "month": "JUNE",
+            "malMonthHeader": "ഇടവം - മിഥുനം",
+            "startDayOfWeek": 1,
+            "days": [
+                {
+                    "date": 1,
+                    "malDate": "18",
+                    "star": "തൃക്കേട്ട",
+                    "moon": "waning",
+                    "moon_illumination": 99.06,
+                    "isSunday": false,
+                    "malMonth": "ഇടവം"
+                },
+                {
+                    "date": 2,
+                    "malDate": "19",
+                    "star": "മൂലം",
+                    "moon": "waning",
+                    "moon_illumination": 96.55,
+                    "isSunday": false
+                },
+                {
+                    "date": 3,
+                    "malDate": "20",
+                    "star": "പൂരാടം",
+                    "moon": "waning",
+                    "moon_illumination": 92.37,
+                    "isSunday": false
+                },
+                {
+                    "date": 4,
+                    "malDate": "21",
+                    "star": "ഉത്രാടം",
+                    "moon": "waning",
+                    "moon_illumination": 86.62,
+                    "isSunday": false,
+                    "holidays": [
+                        {
+                            "name": "Fronleichnam",
+                            "flag": "DE",
+                            "desc": "Corpus Christi, celebrating the real presence of the body and blood of Jesus Christ."
+                        }
+                    ],
+                    "isHoliday": true
+                },
+                {
+                    "date": 5,
+                    "malDate": "22",
+                    "star": "തിരുവോണം",
+                    "moon": "waning",
+                    "moon_illumination": 79.45,
+                    "isSunday": false
+                },
+                {
+                    "date": 6,
+                    "malDate": "23",
+                    "star": "തിരുവോണം",
+                    "moon": "waning",
+                    "moon_illumination": 71.04,
+                    "isSunday": false
+                },
+                {
+                    "date": 7,
+                    "malDate": "24",
+                    "star": "അവിട്ടം",
+                    "moon": "waning",
+                    "moon_illumination": 61.61,
+                    "isSunday": true
+                },
+                {
+                    "date": 8,
+                    "malDate": "25",
+                    "star": "ചതയം",
+                    "moon": "last_quarter",
+                    "moon_illumination": 49.69,
+                    "isSunday": false
+                },
+                {
+                    "date": 9,
+                    "malDate": "26",
+                    "star": "പൂരുരുട്ടാതി",
+                    "moon": "waning",
+                    "moon_illumination": 40.88,
+                    "isSunday": false
+                },
+                {
+                    "date": 10,
+                    "malDate": "27",
+                    "star": "ഉത്രട്ടാതി",
+                    "moon": "waning",
+                    "moon_illumination": 30.39,
+                    "isSunday": false
+                },
+                {
+                    "date": 11,
+                    "malDate": "28",
+                    "star": "രേവതി",
+                    "moon": "waning",
+                    "moon_illumination": 20.52,
+                    "isSunday": false
+                },
+                {
+                    "date": 12,
+                    "malDate": "29",
+                    "star": "അശ്വതി",
+                    "moon": "waning",
+                    "moon_illumination": 11.93,
+                    "isSunday": false
+                },
+                {
+                    "date": 13,
+                    "malDate": "30",
+                    "star": "ഭരണി",
+                    "moon": "waning",
+                    "moon_illumination": 5.31,
+                    "isSunday": false
+                },
+                {
+                    "date": 14,
+                    "malDate": "31",
+                    "star": "കാർത്തിക",
+                    "moon": "waning",
+                    "moon_illumination": 1.27,
+                    "isSunday": true
+                },
+                {
+                    "date": 15,
+                    "malDate": "1",
+                    "star": "മകയിരം",
+                    "moon": "new",
+                    "moon_illumination": 0.17,
+                    "isSunday": false,
+                    "malMonth": "മിഥുനം"
+                },
+                {
+                    "date": 16,
+                    "malDate": "2",
+                    "star": "തിരുവാതിര",
+                    "moon": "waxing",
+                    "moon_illumination": 2.24,
+                    "isSunday": false
+                },
+                {
+                    "date": 17,
+                    "malDate": "3",
+                    "star": "പുണർതം",
+                    "moon": "waxing",
+                    "moon_illumination": 7.12,
+                    "isSunday": false
+                },
+                {
+                    "date": 18,
+                    "malDate": "4",
+                    "star": "പൂയം",
+                    "moon": "waxing",
+                    "moon_illumination": 14.35,
+                    "isSunday": false
+                },
+                {
+                    "date": 19,
+                    "malDate": "5",
+                    "star": "ആയില്യം",
+                    "moon": "waxing",
+                    "moon_illumination": 23.28,
+                    "isSunday": false
+                },
+                {
+                    "date": 20,
+                    "malDate": "6",
+                    "star": "മകം",
+                    "moon": "waxing",
+                    "moon_illumination": 33.25,
+                    "isSunday": false
+                },
+                {
+                    "date": 21,
+                    "malDate": "7",
+                    "star": "പൂരം",
+                    "moon": "waxing",
+                    "moon_illumination": 43.66,
+                    "isSunday": true
+                },
+                {
+                    "date": 22,
+                    "malDate": "8",
+                    "star": "ഉത്രം",
+                    "moon": "first_quarter",
+                    "moon_illumination": 50.16,
+                    "isSunday": false
+                },
+                {
+                    "date": 23,
+                    "malDate": "9",
+                    "star": "അത്തം",
+                    "moon": "waxing",
+                    "moon_illumination": 63.89,
+                    "isSunday": false
+                },
+                {
+                    "date": 24,
+                    "malDate": "10",
+                    "star": "ചിത്തിര",
+                    "moon": "waxing",
+                    "moon_illumination": 73.0,
+                    "isSunday": false
+                },
+                {
+                    "date": 25,
+                    "malDate": "11",
+                    "star": "ചോതി",
+                    "moon": "waxing",
+                    "moon_illumination": 81.08,
+                    "isSunday": false
+                },
+                {
+                    "date": 26,
+                    "malDate": "12",
+                    "star": "വിശാഖം",
+                    "moon": "waxing",
+                    "moon_illumination": 87.92,
+                    "isSunday": false
+                },
+                {
+                    "date": 27,
+                    "malDate": "13",
+                    "star": "അനിഴം",
+                    "moon": "waxing",
+                    "moon_illumination": 93.35,
+                    "isSunday": false
+                },
+                {
+                    "date": 28,
+                    "malDate": "14",
+                    "star": "തൃക്കേട്ട",
+                    "moon": "waxing",
+                    "moon_illumination": 97.22,
+                    "isSunday": true
+                },
+                {
+                    "date": 29,
+                    "malDate": "15",
+                    "star": "മൂലം",
+                    "moon": "waxing",
+                    "moon_illumination": 99.4,
+                    "isSunday": false
+                },
+                {
+                    "date": 30,
+                    "malDate": "16",
+                    "star": "മൂലം",
+                    "moon": "full",
+                    "moon_illumination": 99.87,
+                    "isSunday": false
+                }
+            ],
+            "backgroundImage": "img/250 Kolukkumalai_Munnar.jpg"
+        },
+        {
+            "year": 2026,
+            "month": "JULY",
+            "malMonthHeader": "മിഥുനം - കർക്കടകം",
+            "startDayOfWeek": 3,
+            "days": [
+                {
+                    "date": 1,
+                    "malDate": "17",
+                    "star": "പൂരാടം",
+                    "moon": "waning",
+                    "moon_illumination": 98.4,
+                    "isSunday": false,
+                    "malMonth": "മിഥുനം"
+                },
+                {
+                    "date": 2,
+                    "malDate": "18",
+                    "star": "ഉത്രാടം",
+                    "moon": "waning",
+                    "moon_illumination": 95.19,
+                    "isSunday": false
+                },
+                {
+                    "date": 3,
+                    "malDate": "19",
+                    "star": "തിരുവോണം",
+                    "moon": "waning",
+                    "moon_illumination": 90.21,
+                    "isSunday": false
+                },
+                {
+                    "date": 4,
+                    "malDate": "20",
+                    "star": "അവിട്ടം",
+                    "moon": "waning",
+                    "moon_illumination": 83.58,
+                    "isSunday": false
+                },
+                {
+                    "date": 5,
+                    "malDate": "21",
+                    "star": "ചതയം",
+                    "moon": "waning",
+                    "moon_illumination": 75.47,
+                    "isSunday": true
+                },
+                {
+                    "date": 6,
+                    "malDate": "22",
+                    "star": "പൂരുരുട്ടാതി",
+                    "moon": "waning",
+                    "moon_illumination": 66.09,
+                    "isSunday": false
+                },
+                {
+                    "date": 7,
+                    "malDate": "23",
+                    "star": "ഉത്രട്ടാതി",
+                    "moon": "waning",
+                    "moon_illumination": 55.75,
+                    "isSunday": false
+                },
+                {
+                    "date": 8,
+                    "malDate": "24",
+                    "star": "രേവതി",
+                    "moon": "last_quarter",
+                    "moon_illumination": 49.89,
+                    "isSunday": false
+                },
+                {
+                    "date": 9,
+                    "malDate": "25",
+                    "star": "അശ്വതി",
+                    "moon": "waning",
+                    "moon_illumination": 33.87,
+                    "isSunday": false
+                },
+                {
+                    "date": 10,
+                    "malDate": "26",
+                    "star": "ഭരണി",
+                    "moon": "waning",
+                    "moon_illumination": 23.42,
+                    "isSunday": false
+                },
+                {
+                    "date": 11,
+                    "malDate": "27",
+                    "star": "കാർത്തിക",
+                    "moon": "waning",
+                    "moon_illumination": 14.17,
+                    "isSunday": false
+                },
+                {
+                    "date": 12,
+                    "malDate": "28",
+                    "star": "രോഹിണി",
+                    "moon": "waning",
+                    "moon_illumination": 6.84,
+                    "isSunday": true
+                },
+                {
+                    "date": 13,
+                    "malDate": "29",
+                    "star": "മകയിരം",
+                    "moon": "waning",
+                    "moon_illumination": 2.02,
+                    "isSunday": false
+                },
+                {
+                    "date": 14,
+                    "malDate": "30",
+                    "star": "തിരുവാതിര",
+                    "moon": "new",
+                    "moon_illumination": 0.08,
+                    "isSunday": false
+                },
+                {
+                    "date": 15,
+                    "malDate": "31",
+                    "star": "പുണർതം",
+                    "moon": "waxing",
+                    "moon_illumination": 1.2,
+                    "isSunday": false
+                },
+                {
+                    "date": 16,
+                    "malDate": "32",
+                    "star": "പൂയം",
+                    "moon": "waxing",
+                    "moon_illumination": 5.1,
+                    "isSunday": false
+                },
+                {
+                    "date": 17,
+                    "malDate": "1",
+                    "star": "മകം",
+                    "moon": "waxing",
+                    "moon_illumination": 11.35,
+                    "isSunday": false,
+                    "malMonth": "കർക്കടകം"
+                },
+                {
+                    "date": 18,
+                    "malDate": "2",
+                    "star": "പൂരം",
+                    "moon": "waxing",
+                    "moon_illumination": 19.38,
+                    "isSunday": false
+                },
+                {
+                    "date": 19,
+                    "malDate": "3",
+                    "star": "ഉത്രം",
+                    "moon": "waxing",
+                    "moon_illumination": 28.58,
+                    "isSunday": true
+                },
+                {
+                    "date": 20,
+                    "malDate": "4",
+                    "star": "അത്തം",
+                    "moon": "waxing",
+                    "moon_illumination": 38.42,
+                    "isSunday": false
+                },
+                {
+                    "date": 21,
+                    "malDate": "5",
+                    "star": "ചിത്തിര",
+                    "moon": "first_quarter",
+                    "moon_illumination": 50.09,
+                    "isSunday": false
+                },
+                {
+                    "date": 22,
+                    "malDate": "6",
+                    "star": "ചോതി",
+                    "moon": "waxing",
+                    "moon_illumination": 58.25,
+                    "isSunday": false
+                },
+                {
+                    "date": 23,
+                    "malDate": "7",
+                    "star": "ചോതി",
+                    "moon": "waxing",
+                    "moon_illumination": 67.56,
+                    "isSunday": false
+                },
+                {
+                    "date": 24,
+                    "malDate": "8",
+                    "star": "വിശാഖം",
+                    "moon": "waxing",
+                    "moon_illumination": 76.11,
+                    "isSunday": false
+                },
+                {
+                    "date": 25,
+                    "malDate": "9",
+                    "star": "അനിഴം",
+                    "moon": "waxing",
+                    "moon_illumination": 83.67,
+                    "isSunday": false
+                },
+                {
+                    "date": 26,
+                    "malDate": "10",
+                    "star": "തൃക്കേട്ട",
+                    "moon": "waxing",
+                    "moon_illumination": 90.02,
+                    "isSunday": true
+                },
+                {
+                    "date": 27,
+                    "malDate": "11",
+                    "star": "മൂലം",
+                    "moon": "waxing",
+                    "moon_illumination": 94.96,
+                    "isSunday": false
+                },
+                {
+                    "date": 28,
+                    "malDate": "12",
+                    "star": "പൂരാടം",
+                    "moon": "waxing",
+                    "moon_illumination": 98.29,
+                    "isSunday": false
+                },
+                {
+                    "date": 29,
+                    "malDate": "13",
+                    "star": "ഉത്രാടം",
+                    "moon": "full",
+                    "moon_illumination": 99.97,
+                    "isSunday": false
+                },
+                {
+                    "date": 30,
+                    "malDate": "14",
+                    "star": "തിരുവോണം",
+                    "moon": "waning",
+                    "moon_illumination": 99.53,
+                    "isSunday": false
+                },
+                {
+                    "date": 31,
+                    "malDate": "15",
+                    "star": "അവിട്ടം",
+                    "moon": "waning",
+                    "moon_illumination": 97.24,
+                    "isSunday": false
+                }
+            ],
+            "backgroundImage": "img/262 Wagamon.jpg"
+        },
+        {
+            "year": 2026,
+            "month": "AUGUST",
+            "malMonthHeader": "കർക്കടകം - ചിങ്ങം",
+            "startDayOfWeek": 6,
+            "days": [
+                {
+                    "date": 1,
+                    "malDate": "16",
+                    "star": "ചതയം",
+                    "moon": "waning",
+                    "moon_illumination": 92.98,
+                    "isSunday": false,
+                    "malMonth": "കർക്കടകം"
+                },
+                {
+                    "date": 2,
+                    "malDate": "17",
+                    "star": "പൂരുരുട്ടാതി",
+                    "moon": "waning",
+                    "moon_illumination": 86.83,
+                    "isSunday": true
+                },
+                {
+                    "date": 3,
+                    "malDate": "18",
+                    "star": "ഉത്രട്ടാതി",
+                    "moon": "waning",
+                    "moon_illumination": 78.95,
+                    "isSunday": false
+                },
+                {
+                    "date": 4,
+                    "malDate": "19",
+                    "star": "രേവതി",
+                    "moon": "waning",
+                    "moon_illumination": 69.59,
+                    "isSunday": false
+                },
+                {
+                    "date": 5,
+                    "malDate": "20",
+                    "star": "അശ്വതി",
+                    "moon": "waning",
+                    "moon_illumination": 59.1,
+                    "isSunday": false
+                },
+                {
+                    "date": 6,
+                    "malDate": "21",
+                    "star": "ഭരണി",
+                    "moon": "last_quarter",
+                    "moon_illumination": 49.82,
+                    "isSunday": false
+                },
+                {
+                    "date": 7,
+                    "malDate": "22",
+                    "star": "കാർത്തിക",
+                    "moon": "waning",
+                    "moon_illumination": 36.63,
+                    "isSunday": false
+                },
+                {
+                    "date": 8,
+                    "malDate": "23",
+                    "star": "രോഹിണി",
+                    "moon": "waning",
+                    "moon_illumination": 25.83,
+                    "isSunday": false
+                },
+                {
+                    "date": 9,
+                    "malDate": "24",
+                    "star": "മകയിരം",
+                    "moon": "waning",
+                    "moon_illumination": 16.2,
+                    "isSunday": true
+                },
+                {
+                    "date": 10,
+                    "malDate": "25",
+                    "star": "തിരുവാതിര",
+                    "moon": "waning",
+                    "moon_illumination": 8.4,
+                    "isSunday": false
+                },
+                {
+                    "date": 11,
+                    "malDate": "26",
+                    "star": "പുണർതം",
+                    "moon": "waning",
+                    "moon_illumination": 2.98,
+                    "isSunday": false
+                },
+                {
+                    "date": 12,
+                    "malDate": "27",
+                    "star": "പൂയം",
+                    "moon": "waning",
+                    "moon_illumination": 0.29,
+                    "isSunday": false
+                },
+                {
+                    "date": 13,
+                    "malDate": "28",
+                    "star": "ആയില്യം",
+                    "moon": "new",
+                    "moon_illumination": 0.01,
+                    "isSunday": false
+                },
+                {
+                    "date": 14,
+                    "malDate": "29",
+                    "star": "മകം",
+                    "moon": "waxing",
+                    "moon_illumination": 3.23,
+                    "isSunday": false
+                },
+                {
+                    "date": 15,
+                    "malDate": "30",
+                    "star": "പൂരം",
+                    "moon": "waxing",
+                    "moon_illumination": 8.33,
+                    "isSunday": false,
+                    "holidays": [
+                        {
+                            "name": "Mariä Himmelfahrt",
+                            "flag": "DE",
+                            "desc": "Assumption of Mary into Heaven."
+                        },
+                        {
+                            "name": "Independence Day",
+                            "flag": "IN",
+                            "desc": "Commemorates India's independence from British rule in 1947."
+                        }
+                    ],
+                    "isHoliday": true
+                },
+                {
+                    "date": 16,
+                    "malDate": "31",
+                    "star": "ഉത്രം",
+                    "moon": "waxing",
+                    "moon_illumination": 15.25,
+                    "isSunday": true
+                },
+                {
+                    "date": 17,
+                    "malDate": "1",
+                    "star": "അത്തം",
+                    "moon": "waxing",
+                    "moon_illumination": 23.51,
+                    "isSunday": false,
+                    "malMonth": "ചിങ്ങം",
+                    "holidays": [
+                        {
+                            "name": "Atham",
+                            "flag": "IN",
+                            "desc": "The first day of the 10-day Onam festival, marked by the start of Pookkalam."
+                        }
+                    ],
+                    "isHoliday": true
+                },
+                {
+                    "date": 18,
+                    "malDate": "2",
+                    "star": "ചിത്തിര",
+                    "moon": "waxing",
+                    "moon_illumination": 32.62,
+                    "isSunday": false,
+                    "holidays": [
+                        {
+                            "name": "Chithira",
+                            "flag": "IN",
+                            "desc": "Second day of Onam celebrations."
+                        }
+                    ],
+                    "isHoliday": true
+                },
+                {
+                    "date": 19,
+                    "malDate": "3",
+                    "star": "ചോതി",
+                    "moon": "waxing",
+                    "moon_illumination": 42.17,
+                    "isSunday": false,
+                    "holidays": [
+                        {
+                            "name": "Chothi",
+                            "flag": "IN",
+                            "desc": "Third day of Onam celebrations."
+                        }
+                    ],
+                    "isHoliday": true
+                },
+                {
+                    "date": 20,
+                    "malDate": "4",
+                    "star": "വിശാഖം",
+                    "moon": "first_quarter",
+                    "moon_illumination": 50.22,
+                    "isSunday": false,
+                    "holidays": [
+                        {
+                            "name": "Vishakham",
+                            "flag": "IN",
+                            "desc": "Fourth day of Onam celebrations."
+                        }
+                    ],
+                    "isHoliday": true
+                },
+                {
+                    "date": 21,
+                    "malDate": "5",
+                    "star": "അനിഴം",
+                    "moon": "waxing",
+                    "moon_illumination": 61.28,
+                    "isSunday": false,
+                    "holidays": [
+                        {
+                            "name": "Anizham",
+                            "flag": "IN",
+                            "desc": "Fifth day of Onam celebrations."
+                        }
+                    ],
+                    "isHoliday": true
+                },
+                {
+                    "date": 22,
+                    "malDate": "6",
+                    "star": "തൃക്കേട്ട",
+                    "moon": "waxing",
+                    "moon_illumination": 70.26,
+                    "isSunday": false,
+                    "holidays": [
+                        {
+                            "name": "Thrikketta",
+                            "flag": "IN",
+                            "desc": "Sixth day of Onam celebrations."
+                        }
+                    ],
+                    "isHoliday": true
+                },
+                {
+                    "date": 23,
+                    "malDate": "7",
+                    "star": "മൂലം",
+                    "moon": "waxing",
+                    "moon_illumination": 78.53,
+                    "isSunday": true,
+                    "holidays": [
+                        {
+                            "name": "Moolam",
+                            "flag": "IN",
+                            "desc": "Seventh day of Onam celebrations."
+                        }
+                    ],
+                    "isHoliday": true
+                },
+                {
+                    "date": 24,
+                    "malDate": "8",
+                    "star": "പൂരാടം",
+                    "moon": "waxing",
+                    "moon_illumination": 85.81,
+                    "isSunday": false,
+                    "holidays": [
+                        {
+                            "name": "Pooradam",
+                            "flag": "IN",
+                            "desc": "Eighth day of Onam celebrations."
+                        }
+                    ],
+                    "isHoliday": true
+                },
+                {
+                    "date": 25,
+                    "malDate": "9",
+                    "star": "ഉത്രാടം",
+                    "moon": "waxing",
+                    "moon_illumination": 91.86,
+                    "isSunday": false,
+                    "holidays": [
+                        {
+                            "name": "Uthradam (First Onam)",
+                            "flag": "IN",
+                            "desc": "Ninth day of Onam, considered the eve of Thiruvonam."
+                        }
+                    ],
+                    "isHoliday": true
+                },
+                {
+                    "date": 26,
+                    "malDate": "10",
+                    "star": "തിരുവോണം",
+                    "moon": "waxing",
+                    "moon_illumination": 96.4,
+                    "isSunday": false,
+                    "holidays": [
+                        {
+                            "name": "Thiruvonam",
+                            "flag": "IN",
+                            "desc": "The main day of the Onam harvest festival, celebrating the return of King Mahabali."
+                        }
+                    ],
+                    "isHoliday": true
+                },
+                {
+                    "date": 27,
+                    "malDate": "11",
+                    "star": "അവിട്ടം",
+                    "moon": "waxing",
+                    "moon_illumination": 99.18,
+                    "isSunday": false,
+                    "holidays": [
+                        {
+                            "name": "Avittom (Third Onam)",
+                            "flag": "IN",
+                            "desc": "Third Onam, marking the preparations for King Mahabali's return ascension."
+                        }
+                    ],
+                    "isHoliday": true
+                },
+                {
+                    "date": 28,
+                    "malDate": "12",
+                    "star": "അവിട്ടം",
+                    "moon": "full",
+                    "moon_illumination": 100.0,
+                    "isSunday": false,
+                    "holidays": [
+                        {
+                            "name": "Chathayam (Fourth Onam)",
+                            "flag": "IN",
+                            "desc": "Fourth Onam, often celebrated with boat races."
+                        }
+                    ],
+                    "isHoliday": true
+                },
+                {
+                    "date": 29,
+                    "malDate": "13",
+                    "star": "ചതയം",
+                    "moon": "waning",
+                    "moon_illumination": 98.65,
+                    "isSunday": false
+                },
+                {
+                    "date": 30,
+                    "malDate": "14",
+                    "star": "പൂരുരുട്ടാതി",
+                    "moon": "waning",
+                    "moon_illumination": 95.11,
+                    "isSunday": true
+                },
+                {
+                    "date": 31,
+                    "malDate": "15",
+                    "star": "ഉത്രട്ടാതി",
+                    "moon": "waning",
+                    "moon_illumination": 89.42,
+                    "isSunday": false
+                }
+            ],
+            "backgroundImage": "img/263 House Boat.jpg"
+        },
+        {
+            "year": 2026,
+            "month": "SEPTEMBER",
+            "malMonthHeader": "ചിങ്ങം - കന്നി",
+            "startDayOfWeek": 2,
+            "days": [
+                {
+                    "date": 1,
+                    "malDate": "16",
+                    "star": "രേവതി",
+                    "moon": "waning",
+                    "moon_illumination": 81.75,
+                    "isSunday": false,
+                    "malMonth": "ചിങ്ങം"
+                },
+                {
+                    "date": 2,
+                    "malDate": "17",
+                    "star": "അശ്വതി",
+                    "moon": "waning",
+                    "moon_illumination": 72.42,
+                    "isSunday": false
+                },
+                {
+                    "date": 3,
+                    "malDate": "18",
+                    "star": "ഭരണി",
+                    "moon": "waning",
+                    "moon_illumination": 61.84,
+                    "isSunday": false
+                },
+                {
+                    "date": 4,
+                    "malDate": "19",
+                    "star": "കാർത്തിക",
+                    "moon": "last_quarter",
+                    "moon_illumination": 49.57,
+                    "isSunday": false
+                },
+                {
+                    "date": 5,
+                    "malDate": "20",
+                    "star": "മകയിരം",
+                    "moon": "waning",
+                    "moon_illumination": 39.09,
+                    "isSunday": false
+                },
+                {
+                    "date": 6,
+                    "malDate": "21",
+                    "star": "തിരുവാതിര",
+                    "moon": "waning",
+                    "moon_illumination": 28.15,
+                    "isSunday": true
+                },
+                {
+                    "date": 7,
+                    "malDate": "22",
+                    "star": "പുണർതം",
+                    "moon": "waning",
+                    "moon_illumination": 18.34,
+                    "isSunday": false
+                },
+                {
+                    "date": 8,
+                    "malDate": "23",
+                    "star": "പൂയം",
+                    "moon": "waning",
+                    "moon_illumination": 10.26,
+                    "isSunday": false
+                },
+                {
+                    "date": 9,
+                    "malDate": "24",
+                    "star": "ആയില്യം",
+                    "moon": "waning",
+                    "moon_illumination": 4.35,
+                    "isSunday": false
+                },
+                {
+                    "date": 10,
+                    "malDate": "25",
+                    "star": "മകം",
+                    "moon": "waning",
+                    "moon_illumination": 0.92,
+                    "isSunday": false
+                },
+                {
+                    "date": 11,
+                    "malDate": "26",
+                    "star": "പൂരം",
+                    "moon": "new",
+                    "moon_illumination": 0.02,
+                    "isSunday": false
+                },
+                {
+                    "date": 12,
+                    "malDate": "27",
+                    "star": "ഉത്രം",
+                    "moon": "waxing",
+                    "moon_illumination": 1.65,
+                    "isSunday": false
+                },
+                {
+                    "date": 13,
+                    "malDate": "28",
+                    "star": "അത്തം",
+                    "moon": "waxing",
+                    "moon_illumination": 5.46,
+                    "isSunday": true
+                },
+                {
+                    "date": 14,
+                    "malDate": "29",
+                    "star": "ചിത്തിര",
+                    "moon": "waxing",
+                    "moon_illumination": 11.12,
+                    "isSunday": false
+                },
+                {
+                    "date": 15,
+                    "malDate": "30",
+                    "star": "ചോതി",
+                    "moon": "waxing",
+                    "moon_illumination": 18.25,
+                    "isSunday": false
+                },
+                {
+                    "date": 16,
+                    "malDate": "31",
+                    "star": "വിശാഖം",
+                    "moon": "waxing",
+                    "moon_illumination": 26.45,
+                    "isSunday": false
+                },
+                {
+                    "date": 17,
+                    "malDate": "1",
+                    "star": "അനിഴം",
+                    "moon": "waxing",
+                    "moon_illumination": 35.38,
+                    "isSunday": false,
+                    "malMonth": "കന്നി"
+                },
+                {
+                    "date": 18,
+                    "malDate": "2",
+                    "star": "തൃക്കേട്ട",
+                    "moon": "waxing",
+                    "moon_illumination": 44.72,
+                    "isSunday": false
+                },
+                {
+                    "date": 19,
+                    "malDate": "3",
+                    "star": "മൂലം",
+                    "moon": "first_quarter",
+                    "moon_illumination": 50.24,
+                    "isSunday": false
+                },
+                {
+                    "date": 20,
+                    "malDate": "4",
+                    "star": "പൂരാടം",
+                    "moon": "waxing",
+                    "moon_illumination": 63.5,
+                    "isSunday": true
+                },
+                {
+                    "date": 21,
+                    "malDate": "5",
+                    "star": "പൂരാടം",
+                    "moon": "waxing",
+                    "moon_illumination": 72.41,
+                    "isSunday": false
+                },
+                {
+                    "date": 22,
+                    "malDate": "6",
+                    "star": "ഉത്രാടം",
+                    "moon": "waxing",
+                    "moon_illumination": 80.61,
+                    "isSunday": false
+                },
+                {
+                    "date": 23,
+                    "malDate": "7",
+                    "star": "തിരുവോണം",
+                    "moon": "waxing",
+                    "moon_illumination": 87.8,
+                    "isSunday": false
+                },
+                {
+                    "date": 24,
+                    "malDate": "8",
+                    "star": "അവിട്ടം",
+                    "moon": "waxing",
+                    "moon_illumination": 93.61,
+                    "isSunday": false
+                },
+                {
+                    "date": 25,
+                    "malDate": "9",
+                    "star": "ചതയം",
+                    "moon": "waxing",
+                    "moon_illumination": 97.71,
+                    "isSunday": false
+                },
+                {
+                    "date": 26,
+                    "malDate": "10",
+                    "star": "പൂരുരുട്ടാതി",
+                    "moon": "full",
+                    "moon_illumination": 99.94,
+                    "isSunday": false
+                },
+                {
+                    "date": 27,
+                    "malDate": "11",
+                    "star": "ഉത്രട്ടാതി",
+                    "moon": "waning",
+                    "moon_illumination": 99.49,
+                    "isSunday": true
+                },
+                {
+                    "date": 28,
+                    "malDate": "12",
+                    "star": "രേവതി",
+                    "moon": "waning",
+                    "moon_illumination": 96.76,
+                    "isSunday": false
+                },
+                {
+                    "date": 29,
+                    "malDate": "13",
+                    "star": "അശ്വതി",
+                    "moon": "waning",
+                    "moon_illumination": 91.62,
+                    "isSunday": false
+                },
+                {
+                    "date": 30,
+                    "malDate": "14",
+                    "star": "ഭരണി",
+                    "moon": "waning",
+                    "moon_illumination": 84.25,
+                    "isSunday": false
+                }
+            ],
+            "backgroundImage": "img/269 Chinese-fishing-net.jpg"
+        },
+        {
+            "year": 2026,
+            "month": "OCTOBER",
+            "malMonthHeader": "കന്നി - തുലാം",
+            "startDayOfWeek": 4,
+            "days": [
+                {
+                    "date": 1,
+                    "malDate": "15",
+                    "star": "കാർത്തിക",
+                    "moon": "waning",
+                    "moon_illumination": 75.03,
+                    "isSunday": false,
+                    "malMonth": "കന്നി"
+                },
+                {
+                    "date": 2,
+                    "malDate": "16",
+                    "star": "രോഹിണി",
+                    "moon": "waning",
+                    "moon_illumination": 64.48,
+                    "isSunday": false,
+                    "holidays": [
+                        {
+                            "name": "Gandhi Jayanti",
+                            "flag": "IN",
+                            "desc": "Birthday of Mahatma Gandhi, the Father of the Nation."
+                        }
+                    ],
+                    "isHoliday": true
+                },
+                {
+                    "date": 3,
+                    "malDate": "17",
+                    "star": "മകയിരം",
+                    "moon": "last_quarter",
+                    "moon_illumination": 49.85,
+                    "isSunday": false,
+                    "holidays": [
+                        {
+                            "name": "Tag der Deutschen Einheit",
+                            "flag": "DE",
+                            "desc": "German Unity Day, commemorating the reunification of Germany in 1990."
+                        }
+                    ],
+                    "isHoliday": true
+                },
+                {
+                    "date": 4,
+                    "malDate": "18",
+                    "star": "തിരുവാതിര",
+                    "moon": "waning",
+                    "moon_illumination": 41.78,
+                    "isSunday": true
+                },
+                {
+                    "date": 5,
+                    "malDate": "19",
+                    "star": "പുണർതം",
+                    "moon": "waning",
+                    "moon_illumination": 30.86,
+                    "isSunday": false
+                },
+                {
+                    "date": 6,
+                    "malDate": "20",
+                    "star": "പൂയം",
+                    "moon": "waning",
+                    "moon_illumination": 21.01,
+                    "isSunday": false
+                },
+                {
+                    "date": 7,
+                    "malDate": "21",
+                    "star": "മകം",
+                    "moon": "waning",
+                    "moon_illumination": 12.71,
+                    "isSunday": false
+                },
+                {
+                    "date": 8,
+                    "malDate": "22",
+                    "star": "പൂരം",
+                    "moon": "waning",
+                    "moon_illumination": 6.35,
+                    "isSunday": false
+                },
+                {
+                    "date": 9,
+                    "malDate": "23",
+                    "star": "ഉത്രം",
+                    "moon": "waning",
+                    "moon_illumination": 2.16,
+                    "isSunday": false
+                },
+                {
+                    "date": 10,
+                    "malDate": "24",
+                    "star": "അത്തം",
+                    "moon": "new",
+                    "moon_illumination": 0.11,
+                    "isSunday": false
+                },
+                {
+                    "date": 11,
+                    "malDate": "25",
+                    "star": "ചിത്തിര",
+                    "moon": "waxing",
+                    "moon_illumination": 0.57,
+                    "isSunday": true
+                },
+                {
+                    "date": 12,
+                    "malDate": "26",
+                    "star": "ചോതി",
+                    "moon": "waxing",
+                    "moon_illumination": 2.99,
+                    "isSunday": false
+                },
+                {
+                    "date": 13,
+                    "malDate": "27",
+                    "star": "വിശാഖം",
+                    "moon": "waxing",
+                    "moon_illumination": 7.26,
+                    "isSunday": false
+                },
+                {
+                    "date": 14,
+                    "malDate": "28",
+                    "star": "അനിഴം",
+                    "moon": "waxing",
+                    "moon_illumination": 13.11,
+                    "isSunday": false
+                },
+                {
+                    "date": 15,
+                    "malDate": "29",
+                    "star": "അനിഴം",
+                    "moon": "waxing",
+                    "moon_illumination": 20.23,
+                    "isSunday": false
+                },
+                {
+                    "date": 16,
+                    "malDate": "30",
+                    "star": "തൃക്കേട്ട",
+                    "moon": "waxing",
+                    "moon_illumination": 28.35,
+                    "isSunday": false
+                },
+                {
+                    "date": 17,
+                    "malDate": "31",
+                    "star": "മൂലം",
+                    "moon": "waxing",
+                    "moon_illumination": 37.19,
+                    "isSunday": false
+                },
+                {
+                    "date": 18,
+                    "malDate": "1",
+                    "star": "പൂരാടം",
+                    "moon": "first_quarter",
+                    "moon_illumination": 50.05,
+                    "isSunday": true,
+                    "malMonth": "തുലാം"
+                },
+                {
+                    "date": 19,
+                    "malDate": "2",
+                    "star": "ഉത്രാടം",
+                    "moon": "waxing",
+                    "moon_illumination": 56.0,
+                    "isSunday": false
+                },
+                {
+                    "date": 20,
+                    "malDate": "3",
+                    "star": "തിരുവോണം",
+                    "moon": "waxing",
+                    "moon_illumination": 65.43,
+                    "isSunday": false
+                },
+                {
+                    "date": 21,
+                    "malDate": "4",
+                    "star": "അവിട്ടം",
+                    "moon": "waxing",
+                    "moon_illumination": 74.48,
+                    "isSunday": false
+                },
+                {
+                    "date": 22,
+                    "malDate": "5",
+                    "star": "ചതയം",
+                    "moon": "waxing",
+                    "moon_illumination": 82.78,
+                    "isSunday": false
+                },
+                {
+                    "date": 23,
+                    "malDate": "6",
+                    "star": "പൂരുരുട്ടാതി",
+                    "moon": "waxing",
+                    "moon_illumination": 89.91,
+                    "isSunday": false
+                },
+                {
+                    "date": 24,
+                    "malDate": "7",
+                    "star": "ഉത്രട്ടാതി",
+                    "moon": "waxing",
+                    "moon_illumination": 95.42,
+                    "isSunday": false
+                },
+                {
+                    "date": 25,
+                    "malDate": "8",
+                    "star": "രേവതി",
+                    "moon": "waxing",
+                    "moon_illumination": 98.85,
+                    "isSunday": true
+                },
+                {
+                    "date": 26,
+                    "malDate": "9",
+                    "star": "അശ്വതി",
+                    "moon": "full",
+                    "moon_illumination": 99.84,
+                    "isSunday": false
+                },
+                {
+                    "date": 27,
+                    "malDate": "10",
+                    "star": "ഭരണി",
+                    "moon": "waning",
+                    "moon_illumination": 98.1,
+                    "isSunday": false
+                },
+                {
+                    "date": 28,
+                    "malDate": "11",
+                    "star": "കാർത്തിക",
+                    "moon": "waning",
+                    "moon_illumination": 93.68,
+                    "isSunday": false
+                },
+                {
+                    "date": 29,
+                    "malDate": "12",
+                    "star": "രോഹിണി",
+                    "moon": "waning",
+                    "moon_illumination": 86.8,
+                    "isSunday": false
+                },
+                {
+                    "date": 30,
+                    "malDate": "13",
+                    "star": "മകയിരം",
+                    "moon": "waning",
+                    "moon_illumination": 77.9,
+                    "isSunday": false
+                },
+                {
+                    "date": 31,
+                    "malDate": "14",
+                    "star": "തിരുവാതിര",
+                    "moon": "waning",
+                    "moon_illumination": 67.57,
+                    "isSunday": false
+                }
+            ],
+            "backgroundImage": "img/270 Fishing.jpg"
+        },
+        {
+            "year": 2026,
+            "month": "NOVEMBER",
+            "malMonthHeader": "തുലാം - വൃശ്ചികം",
+            "startDayOfWeek": 0,
+            "days": [
+                {
+                    "date": 1,
+                    "malDate": "15",
+                    "star": "പുണർതം",
+                    "moon": "waning",
+                    "moon_illumination": 56.46,
+                    "isSunday": true,
+                    "malMonth": "തുലാം",
+                    "holidays": [
+                        {
+                            "name": "Allerheiligen",
+                            "flag": "DE",
+                            "desc": "All Saints' Day, honoring all saints of the church."
+                        }
+                    ],
+                    "isHoliday": true
+                },
+                {
+                    "date": 2,
+                    "malDate": "16",
+                    "star": "പൂയം",
+                    "moon": "last_quarter",
+                    "moon_illumination": 49.88,
+                    "isSunday": false
+                },
+                {
+                    "date": 3,
+                    "malDate": "17",
+                    "star": "ആയില്യം",
+                    "moon": "waning",
+                    "moon_illumination": 34.41,
+                    "isSunday": false
+                },
+                {
+                    "date": 4,
+                    "malDate": "18",
+                    "star": "മകം",
+                    "moon": "waning",
+                    "moon_illumination": 24.55,
+                    "isSunday": false
+                },
+                {
+                    "date": 5,
+                    "malDate": "19",
+                    "star": "പൂരം",
+                    "moon": "waning",
+                    "moon_illumination": 16.03,
+                    "isSunday": false
+                },
+                {
+                    "date": 6,
+                    "malDate": "20",
+                    "star": "ഉത്രം",
+                    "moon": "waning",
+                    "moon_illumination": 9.16,
+                    "isSunday": false
+                },
+                {
+                    "date": 7,
+                    "malDate": "21",
+                    "star": "അത്തം",
+                    "moon": "waning",
+                    "moon_illumination": 4.17,
+                    "isSunday": false
+                },
+                {
+                    "date": 8,
+                    "malDate": "22",
+                    "star": "ചിത്തിര",
+                    "moon": "waning",
+                    "moon_illumination": 1.17,
+                    "isSunday": true
+                },
+                {
+                    "date": 9,
+                    "malDate": "23",
+                    "star": "ചോതി",
+                    "moon": "new",
+                    "moon_illumination": 0.19,
+                    "isSunday": false
+                },
+                {
+                    "date": 10,
+                    "malDate": "24",
+                    "star": "വിശാഖം",
+                    "moon": "waxing",
+                    "moon_illumination": 1.16,
+                    "isSunday": false
+                },
+                {
+                    "date": 11,
+                    "malDate": "25",
+                    "star": "അനിഴം",
+                    "moon": "waxing",
+                    "moon_illumination": 3.97,
+                    "isSunday": false
+                },
+                {
+                    "date": 12,
+                    "malDate": "26",
+                    "star": "തൃക്കേട്ട",
+                    "moon": "waxing",
+                    "moon_illumination": 8.44,
+                    "isSunday": false
+                },
+                {
+                    "date": 13,
+                    "malDate": "27",
+                    "star": "മൂലം",
+                    "moon": "waxing",
+                    "moon_illumination": 14.36,
+                    "isSunday": false
+                },
+                {
+                    "date": 14,
+                    "malDate": "28",
+                    "star": "പൂരാടം",
+                    "moon": "waxing",
+                    "moon_illumination": 21.53,
+                    "isSunday": false
+                },
+                {
+                    "date": 15,
+                    "malDate": "29",
+                    "star": "ഉത്രാടം",
+                    "moon": "waxing",
+                    "moon_illumination": 29.71,
+                    "isSunday": true
+                },
+                {
+                    "date": 16,
+                    "malDate": "30",
+                    "star": "തിരുവോണം",
+                    "moon": "waxing",
+                    "moon_illumination": 38.67,
+                    "isSunday": false
+                },
+                {
+                    "date": 17,
+                    "malDate": "1",
+                    "star": "അവിട്ടം",
+                    "moon": "first_quarter",
+                    "moon_illumination": 50.22,
+                    "isSunday": false,
+                    "malMonth": "വൃശ്ചികം"
+                },
+                {
+                    "date": 18,
+                    "malDate": "2",
+                    "star": "ചതയം",
+                    "moon": "waxing",
+                    "moon_illumination": 57.98,
+                    "isSunday": false
+                },
+                {
+                    "date": 19,
+                    "malDate": "3",
+                    "star": "പൂരുരുട്ടാതി",
+                    "moon": "waxing",
+                    "moon_illumination": 67.73,
+                    "isSunday": false
+                },
+                {
+                    "date": 20,
+                    "malDate": "4",
+                    "star": "പൂരുരുട്ടാതി",
+                    "moon": "waxing",
+                    "moon_illumination": 77.04,
+                    "isSunday": false
+                },
+                {
+                    "date": 21,
+                    "malDate": "5",
+                    "star": "ഉത്രട്ടാതി",
+                    "moon": "waxing",
+                    "moon_illumination": 85.43,
+                    "isSunday": false
+                },
+                {
+                    "date": 22,
+                    "malDate": "6",
+                    "star": "രേവതി",
+                    "moon": "waxing",
+                    "moon_illumination": 92.37,
+                    "isSunday": true
+                },
+                {
+                    "date": 23,
+                    "malDate": "7",
+                    "star": "അശ്വതി",
+                    "moon": "waxing",
+                    "moon_illumination": 97.28,
+                    "isSunday": false
+                },
+                {
+                    "date": 24,
+                    "malDate": "8",
+                    "star": "ഭരണി",
+                    "moon": "full",
+                    "moon_illumination": 99.81,
+                    "isSunday": false
+                },
+                {
+                    "date": 25,
+                    "malDate": "9",
+                    "star": "കാർത്തിക",
+                    "moon": "waning",
+                    "moon_illumination": 99.16,
+                    "isSunday": false
+                },
+                {
+                    "date": 26,
+                    "malDate": "10",
+                    "star": "മകയിരം",
+                    "moon": "waning",
+                    "moon_illumination": 95.73,
+                    "isSunday": false
+                },
+                {
+                    "date": 27,
+                    "malDate": "11",
+                    "star": "തിരുവാതിര",
+                    "moon": "waning",
+                    "moon_illumination": 89.62,
+                    "isSunday": false
+                },
+                {
+                    "date": 28,
+                    "malDate": "12",
+                    "star": "പുണർതം",
+                    "moon": "waning",
+                    "moon_illumination": 81.3,
+                    "isSunday": false
+                },
+                {
+                    "date": 29,
+                    "malDate": "13",
+                    "star": "പൂയം",
+                    "moon": "waning",
+                    "moon_illumination": 71.44,
+                    "isSunday": true
+                },
+                {
+                    "date": 30,
+                    "malDate": "14",
+                    "star": "ആയില്യം",
+                    "moon": "waning",
+                    "moon_illumination": 60.71,
+                    "isSunday": false
+                }
+            ],
+            "backgroundImage": "img/ayurveda_medicines_2.jpg"
+        },
+        {
+            "year": 2026,
+            "month": "DECEMBER",
+            "malMonthHeader": "വൃശ്ചികം - ധനു",
+            "startDayOfWeek": 2,
+            "days": [
+                {
+                    "date": 1,
+                    "malDate": "15",
+                    "star": "മകം",
+                    "moon": "last_quarter",
+                    "moon_illumination": 49.74,
+                    "isSunday": false,
+                    "malMonth": "വൃശ്ചികം"
+                },
+                {
+                    "date": 2,
+                    "malDate": "16",
+                    "star": "പൂരം",
+                    "moon": "waning",
+                    "moon_illumination": 39.08,
+                    "isSunday": false
+                },
+                {
+                    "date": 3,
+                    "malDate": "17",
+                    "star": "ഉത്രം",
+                    "moon": "waning",
+                    "moon_illumination": 29.18,
+                    "isSunday": false
+                },
+                {
+                    "date": 4,
+                    "malDate": "18",
+                    "star": "അത്തം",
+                    "moon": "waning",
+                    "moon_illumination": 20.38,
+                    "isSunday": false
+                },
+                {
+                    "date": 5,
+                    "malDate": "19",
+                    "star": "ചിത്തിര",
+                    "moon": "waning",
+                    "moon_illumination": 12.96,
+                    "isSunday": false
+                },
+                {
+                    "date": 6,
+                    "malDate": "20",
+                    "star": "ചോതി",
+                    "moon": "waning",
+                    "moon_illumination": 7.12,
+                    "isSunday": true
+                },
+                {
+                    "date": 7,
+                    "malDate": "21",
+                    "star": "വിശാഖം",
+                    "moon": "waning",
+                    "moon_illumination": 3.0,
+                    "isSunday": false
+                },
+                {
+                    "date": 8,
+                    "malDate": "22",
+                    "star": "അനിഴം",
+                    "moon": "waning",
+                    "moon_illumination": 0.69,
+                    "isSunday": false
+                },
+                {
+                    "date": 9,
+                    "malDate": "23",
+                    "star": "തൃക്കേട്ട",
+                    "moon": "new",
+                    "moon_illumination": 0.17,
+                    "isSunday": false
+                },
+                {
+                    "date": 10,
+                    "malDate": "24",
+                    "star": "മൂലം",
+                    "moon": "waxing",
+                    "moon_illumination": 1.54,
+                    "isSunday": false
+                },
+                {
+                    "date": 11,
+                    "malDate": "25",
+                    "star": "പൂരാടം",
+                    "moon": "waxing",
+                    "moon_illumination": 4.6,
+                    "isSunday": false
+                },
+                {
+                    "date": 12,
+                    "malDate": "26",
+                    "star": "ഉത്രാടം",
+                    "moon": "waxing",
+                    "moon_illumination": 9.26,
+                    "isSunday": false
+                },
+                {
+                    "date": 13,
+                    "malDate": "27",
+                    "star": "ഉത്രാടം",
+                    "moon": "waxing",
+                    "moon_illumination": 15.39,
+                    "isSunday": true
+                },
+                {
+                    "date": 14,
+                    "malDate": "28",
+                    "star": "തിരുവോണം",
+                    "moon": "waxing",
+                    "moon_illumination": 22.8,
+                    "isSunday": false
+                },
+                {
+                    "date": 15,
+                    "malDate": "29",
+                    "star": "അവിട്ടം",
+                    "moon": "waxing",
+                    "moon_illumination": 31.31,
+                    "isSunday": false
+                },
+                {
+                    "date": 16,
+                    "malDate": "1",
+                    "star": "ചതയം",
+                    "moon": "waxing",
+                    "moon_illumination": 40.69,
+                    "isSunday": false,
+                    "malMonth": "ധനു"
+                },
+                {
+                    "date": 17,
+                    "malDate": "2",
+                    "star": "പൂരുരുട്ടാതി",
+                    "moon": "first_quarter",
+                    "moon_illumination": 50.25,
+                    "isSunday": false
+                },
+                {
+                    "date": 18,
+                    "malDate": "3",
+                    "star": "ഉത്രട്ടാതി",
+                    "moon": "waxing",
+                    "moon_illumination": 60.95,
+                    "isSunday": false
+                },
+                {
+                    "date": 19,
+                    "malDate": "4",
+                    "star": "രേവതി",
+                    "moon": "waxing",
+                    "moon_illumination": 71.08,
+                    "isSunday": false
+                },
+                {
+                    "date": 20,
+                    "malDate": "5",
+                    "star": "അശ്വതി",
+                    "moon": "waxing",
+                    "moon_illumination": 80.57,
+                    "isSunday": true
+                },
+                {
+                    "date": 21,
+                    "malDate": "6",
+                    "star": "ഭരണി",
+                    "moon": "waxing",
+                    "moon_illumination": 88.8,
+                    "isSunday": false
+                },
+                {
+                    "date": 22,
+                    "malDate": "7",
+                    "star": "കാർത്തിക",
+                    "moon": "waxing",
+                    "moon_illumination": 95.13,
+                    "isSunday": false
+                },
+                {
+                    "date": 23,
+                    "malDate": "8",
+                    "star": "രോഹിണി",
+                    "moon": "waxing",
+                    "moon_illumination": 98.94,
+                    "isSunday": false
+                },
+                {
+                    "date": 24,
+                    "malDate": "9",
+                    "star": "മകയിരം",
+                    "moon": "full",
+                    "moon_illumination": 99.89,
+                    "isSunday": false
+                },
+                {
+                    "date": 25,
+                    "malDate": "10",
+                    "star": "തിരുവാതിര",
+                    "moon": "waning",
+                    "moon_illumination": 97.63,
+                    "isSunday": false,
+                    "holidays": [
+                        {
+                            "name": "Christmas / Weihnachtstag",
+                            "flag": "DE-IN",
+                            "desc": "Christmas Day, celebrating the birth of Jesus."
+                        }
+                    ],
+                    "isHoliday": true
+                },
+                {
+                    "date": 26,
+                    "malDate": "11",
+                    "star": "പുണർതം",
+                    "moon": "waning",
+                    "moon_illumination": 92.6,
+                    "isSunday": false,
+                    "holidays": [
+                        {
+                            "name": "Boxing Day/St. Stephen’s Day",
+                            "flag": "DE",
+                            "desc": "A public holiday focused on family, church, and visiting friends."
+                        }
+                    ],
+                    "isHoliday": true
+                },
+                {
+                    "date": 27,
+                    "malDate": "12",
+                    "star": "പൂയം",
+                    "moon": "waning",
+                    "moon_illumination": 85.21,
+                    "isSunday": true
+                },
+                {
+                    "date": 28,
+                    "malDate": "13",
+                    "star": "മകം",
+                    "moon": "waning",
+                    "moon_illumination": 76.1,
+                    "isSunday": false
+                },
+                {
+                    "date": 29,
+                    "malDate": "14",
+                    "star": "പൂരം",
+                    "moon": "waning",
+                    "moon_illumination": 65.95,
+                    "isSunday": false
+                },
+                {
+                    "date": 30,
+                    "malDate": "15",
+                    "star": "ഉത്രം",
+                    "moon": "waning",
+                    "moon_illumination": 55.4,
+                    "isSunday": false
+                },
+                {
+                    "date": 31,
+                    "malDate": "16",
+                    "star": "അത്തം",
+                    "moon": "last_quarter",
+                    "moon_illumination": 49.69,
+                    "isSunday": false
+                }
+            ],
+            "backgroundImage": "img/ponmudi_thiruvananthapuram_933.jpg"
+        }
+    ]
+}
